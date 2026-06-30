@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Manish, a passionate fresher Flutter Developer building high-performance, beautiful, and native Android & iOS mobile applications.">
+  <meta name="keywords" content="Flutter Developer, Mobile App Developer, Dart, Portfolio, Fresher Developer, Android, iOS">
+  <meta name="author" content="Manish">
+  
+  <title>Manish | Fresher Flutter Developer Portfolio</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Header Section -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="#home" class="logo" id="navLogo">
+        <i class="fa-brands fa-flutter"></i> Manish<span>.dev</span>
+      </a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active" id="linkHome">Home</a>
+        <a href="#about" class="nav-link" id="linkAbout">About</a>
+        <a href="#skills" class="nav-link" id="linkSkills">Skills</a>
+        <a href="#projects" class="nav-link" id="linkProjects">Projects</a>
+        <a href="#contact" class="nav-link" id="linkContact">Contact</a>
+      </nav>
+      
+      <div class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-left">
+          <span class="hero-greeting">Welcome to my Portfolio</span>
+          <h1 class="hero-title">Hi, I'm <span>Manish</span></h1>
+          <div class="hero-subtitle">
+            I build <span id="typewriter"></span><span class="cursor">|</span>
+          </div>
+          <p class="hero-description">
+            A passionate fresher Flutter Developer dedicated to crafting stunning, native cross-platform mobile apps. Focused on smooth animations, clean code (BLoC/Provider), and premium user experiences.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary" id="btnViewProjects">
+              View My Work <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="btnContactMe">
+              Let's Talk <i class="fa-solid fa-comments"></i>
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://linkedin.com/in/manish-flutter-dev" target="_blank" rel="noopener noreferrer" id="socialHeroLinkedin" aria-label="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/manish-dev" target="_blank" rel="noopener noreferrer" id="socialHeroGithub" aria-label="GitHub Profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="mailto:manish.dev.flutter@gmail.com" id="socialHeroEmail" aria-label="Send Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-image-container reveal-right">
+          <div class="hero-bg-glow"></div>
+          <div class="hero-image-wrapper">
+            <img src="assets/images/DSC_2502.JPG.jpeg" alt="Manish Developer Avatar" class="hero-image" id="heroAvatarImg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About <span>Me</span></h2>
+        
+        <div class="about-grid">
+          <div class="about-details glass-panel reveal-left" id="aboutDetailsPanel">
+            <div class="about-info-cards">
+              <div class="info-card glass-panel" id="aboutCardGrad">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h4>Education</h4>
+                <p> BCA in Computer Science (Graduate)</p>
+              </div>
+              <div class="info-card glass-panel" id="aboutCardRole">
+                <i class="fa-brands fa-flutter"></i>
+                <h4>Specialization</h4>
+                <p>Flutter Mobile Apps</p>
+              </div>
+              <div class="info-card glass-panel" id="aboutCardProj">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h4>Projects Built</h4>
+                <p>4+ Flutter Apps</p>
+              </div>
+              <div class="info-card glass-panel" id="aboutCardCommits">
+                <i class="fa-solid fa-fire"></i>
+                <h4>Passion</h4>
+                <p>100% Dedicated & Fast Learner</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-content reveal-right">
+            <div class="about-text">
+              <p><strong>Hello! I'm Manish</strong>, a fresh graduate and highly enthusiastic mobile application developer specializing in the Flutter framework and Dart language.</p>
+              <p>Although I am at the starting phase of my professional career, my journey in software engineering has been fueled by constant learning, coding personal apps, and exploring cross-platform optimization. I enjoy bringing mockups to life with pixel-perfect responsive layouts and smooth micro-animations.</p>
+              <p>I aim to write clean, maintainable code following architecture patterns like BLoC or Provider, making sure the apps I create are not just visually outstanding, but also robust and scalable.</p>
+            </div>
+            
+            <div class="about-skills-tag">
+              <div class="about-tag-label">Key Strengths:</div>
+              <span class="badge"><i class="fa-solid fa-circle-check" style="color: var(--color-primary);"></i> Clean Architecture</span>
+              <span class="badge"><i class="fa-solid fa-circle-check" style="color: var(--color-primary);"></i> State Management</span>
+              <span class="badge"><i class="fa-solid fa-circle-check" style="color: var(--color-primary);"></i> Custom UI Design</span>
+              <span class="badge"><i class="fa-solid fa-circle-check" style="color: var(--color-primary);"></i> API Integration</span>
+              <span class="badge"><i class="fa-solid fa-circle-check" style="color: var(--color-primary);"></i> Debugging & Testing</span>
+              <span class="badge"><i class="fa-solid fa-circle-check" style="color: var(--color-primary);"></i> Fast Adapter of New Tech</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        
+        <div class="skills-container">
+          <!-- Mobile Development -->
+          <div class="skill-category glass-panel reveal" id="skillsCategoryMobile">
+            <h3 class="skill-category-title">
+              <i class="fa-solid fa-mobile-screen-button"></i> Mobile Development
+            </h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Flutter Framework</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-progress-bar">
+                  <div class="skill-progress-fill" data-progress="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Dart Language</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-progress-bar">
+                  <div class="skill-progress-fill" data-progress="85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">State Management (BLoC / Provider)</span>
+                  <span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-progress-bar">
+                  <div class="skill-progress-fill" data-progress="80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend & Database -->
+          <div class="skill-category glass-panel reveal delay-100" id="skillsCategoryBackend">
+            <h3 class="skill-category-title">
+              <i class="fa-solid fa-database"></i> Backend & Storage
+            </h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Firebase (Auth, Firestore, Cloud Messaging)</span>
+                  <span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-progress-bar">
+                  <div class="skill-progress-fill" data-progress="75%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">REST APIs & JSON Parsing</span>
+                  <span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-progress-bar">
+                  <div class="skill-progress-fill" data-progress="80%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Local Databases (Shared Preferences)</span>
+                  <span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-progress-bar">
+                  <div class="skill-progress-fill" data-progress="75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Version Control & Tools -->
+          <div class="skill-category glass-panel reveal delay-200" id="skillsCategoryTools">
+            <h3 class="skill-category-title">
+              <i class="fa-solid fa-screwdriver-wrench"></i> Version Control & Tools
+            </h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Git & GitHub</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-progress-bar">
+                  <div class="skill-progress-fill" data-progress="85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Android Studio & VS Code</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-progress-bar">
+                  <div class="skill-progress-fill" data-progress="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">UI/UX Layout Concepts</span>
+                  <span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-progress-bar">
+                  <div class="skill-progress-fill" data-progress="80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title">My <span>Projects</span></h2>
+        
+        <div class="projects-grid">
+          <!-- Project 1: Calculator App -->
+          <div class="project-card glass-panel reveal" id="projectCardCalculator">
+            <div class="project-image-box">
+              <img src="assets/images/calculator.png" alt="Calculator App Mockup" class="project-image">
+              <div class="project-overlay">
+                <div class="project-links-overlay">
+                  <a href="https://github.com/manish-dev/calculator-flutter" target="_blank" rel="noopener noreferrer" title="View Source on GitHub" class="project-link-icon" id="linkCalcGithubIcon">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="project-tag">Flutter</span>
+                <span class="project-tag">Dart</span>
+                <span class="project-tag">Neumorphism</span>
+              </div>
+              <h3 class="project-title">Calculator App</h3>
+              <p class="project-description">
+                A sleek, glassmorphic styled calculator app designed with Flutter. Includes advanced scientific functions, historical calculation log records, and a custom light/dark theme module.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/manish-dev/calculator-flutter" target="_blank" rel="noopener noreferrer" class="project-action-link" id="linkCalcSource">
+                  View Source <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Flutter Learning App -->
+          <div class="project-card glass-panel reveal delay-100" id="projectCardLearn">
+            <div class="project-image-box">
+              <img src="assets/images/learning_app.png" alt="Flutter Learning App Mockup" class="project-image">
+              <div class="project-overlay">
+                <div class="project-links-overlay">
+                  <a href="https://github.com/manish-dev/flutter-learning-hub" target="_blank" rel="noopener noreferrer" title="View Source on GitHub" class="project-link-icon" id="linkLearnGithubIcon">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="project-tag">Flutter</span>
+                <span class="project-tag">Dart</span>
+                <span class="project-tag">SQLite</span>
+              </div>
+              <h3 class="project-title">Flutter Learning Hub</h3>
+              <p class="project-description">
+                An educational application containing organized Flutter & Dart interactive tutorials. Users can solve built-in programming quizzes, save bookmarks, and trace progress using local database persistence.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/manish-dev/flutter-learning-hub" target="_blank" rel="noopener noreferrer" class="project-action-link" id="linkLearnSource">
+                  View Source <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Task Manager App -->
+          <div class="project-card glass-panel reveal delay-200" id="projectCardTaskManager">
+            <div class="project-image-box">
+              <img src="assets/images/task_manager.png" alt="Task Manager App Mockup" class="project-image">
+              <div class="project-overlay">
+                <div class="project-links-overlay">
+                  <a href="https://github.com/manish-dev/flutter-task-manager" target="_blank" rel="noopener noreferrer" title="View Source on GitHub" class="project-link-icon" id="linkTaskGithubIcon">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="project-tag">Flutter</span>
+                <span class="project-tag">BLoC</span>
+                <span class="project-tag">Local Notification</span>
+              </div>
+              <h3 class="project-title">Task Manager App</h3>
+              <p class="project-description">
+                A rich productivity application. Supports color-coded task categories, task duration tracking, interactive calendar agenda feeds, local alarm notifications, and progress charts using BLoC state architecture.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/manish-dev/flutter-task-manager" target="_blank" rel="noopener noreferrer" class="project-action-link" id="linkTaskSource">
+                  View Source <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Todo List App -->
+          <div class="project-card glass-panel reveal delay-300" id="projectCardTodoList">
+            <div class="project-image-box">
+              <img src="assets/images/todo_list.png" alt="Todo List App Mockup" class="project-image">
+              <div class="project-overlay">
+                <div class="project-links-overlay">
+                  <a href="https://github.com/manish-dev/flutter-todo-app" target="_blank" rel="noopener noreferrer" title="View Source on GitHub" class="project-link-icon" id="linkTodoGithubIcon">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="project-tag">Flutter</span>
+                <span class="project-tag">Hive DB</span>
+                <span class="project-tag">Provider</span>
+              </div>
+              <h3 class="project-title">Todo List App</h3>
+              <p class="project-description">
+                A minimal, highly reactive todo checklist. Features quick gesture swipe dismissals, re-orderable lists, category tags, offline synchronization with Hive local storage, and subtle micro-animations.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/manish-dev/flutter-todo-app" target="_blank" rel="noopener noreferrer" class="project-action-link" id="linkTodoSource">
+                  View Source <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <p class="contact-info-desc">
+              I am open to job opportunities, internships, and collaborations. Feel free to reach out via phone, email, or social profiles!
+            </p>
+            
+            <div class="contact-details-list">
+              <!-- Gmail Detail -->
+              <div class="contact-detail-item" id="contactDetailEmail">
+                <div class="contact-icon-wrapper">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="contact-detail-text">
+                  <h4>Email Me</h4>
+                  <p><a href="mailto:manish.malhi001@gmail.com">manish.malhi001@gmail.com</a></p>
+                </div>
+              </div>
+              
+              <!-- Call Detail -->
+              <div class="contact-detail-item" id="contactDetailPhone">
+                <div class="contact-icon-wrapper">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="contact-detail-text">
+                  <h4>Call Me</h4>
+                  <p><a href="tel:+917889224094">+91 78892 24094</a></p>
+                </div>
+              </div>
+              
+              <!-- Location Detail -->
+              <div class="contact-detail-item" id="contactDetailLocation">
+                <div class="contact-icon-wrapper">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-detail-text">
+                  <h4>Location</h4>
+                  <p>India (Available for Remote Work)</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="contact-social-links">
+              <h4>Connect With Me</h4>
+              <div class="social-icons-row">
+                <a href="https://linkedin.com/in/manish-flutter-dev" target="_blank" rel="noopener noreferrer" title="LinkedIn Profile" id="linkContactLinkedin">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/manish-dev" target="_blank" rel="noopener noreferrer" title="GitHub Profile" id="linkContactGithub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="contact-form-panel glass-panel reveal-right" id="contactFormWrapper">
+            <form class="contact-form" id="contactForm" action="#">
+              <div class="form-group">
+                <input type="text" id="contactName" class="form-input" placeholder=" " required autocomplete="name">
+                <label for="contactName" class="form-label">Full Name</label>
+              </div>
+              <div class="form-group">
+                <input type="email" id="contactEmail" class="form-input" placeholder=" " required autocomplete="email">
+                <label for="contactEmail" class="form-label">Email Address</label>
+              </div>
+              <div class="form-group">
+                <input type="text" id="contactSubject" class="form-input" placeholder=" " required>
+                <label for="contactSubject" class="form-label">Subject</label>
+              </div>
+              <div class="form-group">
+                <textarea id="contactMessage" class="form-input" placeholder=" " required></textarea>
+                <label for="contactMessage" class="form-label">Message</label>
+              </div>
+              <button type="submit" class="btn btn-primary" id="btnSubmitContact">
+                Send Message <i class="fa-solid fa-paper-plane"></i>
+              </button>
+              
+              <div class="form-status" id="formStatus"></div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Messages Inbox for Manish (Admin View) -->
+        <div class="inbox-container reveal" id="inboxContainer" style="margin-top: 50px;">
+          <div class="inbox-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <h3 style="font-family: var(--font-heading); font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-inbox" style="color: var(--color-primary);"></i> Messages Inbox 
+              <span id="inboxBadge" style="font-size: 0.8rem; background: var(--color-primary); color: var(--text-inverse); padding: 2px 8px; border-radius: 12px; font-weight: 700;">0</span>
+            </h3>
+            <div style="display: flex; gap: 10px;">
+              <button class="btn btn-secondary" id="btnToggleInbox" style="padding: 8px 16px; font-size: 0.9rem;">
+                Show Inbox <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <button class="btn btn-secondary" id="btnClearInbox" style="padding: 8px 16px; font-size: 0.9rem; border-color: rgba(239, 68, 68, 0.3); color: #ef4444; display: none;">
+                Clear All <i class="fa-solid fa-trash-can"></i>
+              </button>
+            </div>
+          </div>
+          
+          <div class="inbox-messages-list glass-panel" id="inboxMessagesList" style="display: none; padding: 25px; flex-direction: column; gap: 20px; max-height: 450px; overflow-y: auto;">
+            <div class="no-messages" id="noMessagesPlaceholder" style="text-align: center; color: var(--text-muted); padding: 30px 0;">
+              <i class="fa-regular fa-envelope-open" style="font-size: 2.5rem; margin-bottom: 15px; display: block; opacity: 0.5;"></i>
+              No messages received yet. Submit the contact form above to test it!
+            </div>
+            <!-- Message cards will be injected here dynamically by JavaScript -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-logo">
+        Manish<span>.dev</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-text">
+        &copy; 2026 Manish. All rights reserved. Created with <i class="fa-solid fa-heart" style="color: var(--color-primary);"></i> for Flutter Development.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
